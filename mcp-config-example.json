@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "weights-and-measures": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "F:/Documents/GitHub/weights-and-measures-mcp-server",
+        "run",
+        "weights-and-measures-server"
+      ]
+    }
+  }
+}
+
+Note: Replace "F:/Documents/GitHub/weights-and-measures-mcp-server" with the absolute path to your installation.
+
+For Windows users, use forward slashes (/) or double backslashes (\\) in paths.
+For macOS/Linux users, use the full path like "/Users/username/path/to/weights-and-measures-mcp-server"
