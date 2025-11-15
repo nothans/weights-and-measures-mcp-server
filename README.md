@@ -143,12 +143,6 @@ Once connected to an MCP client (like Claude Desktop), you can:
 
 ## Development
 
-### Running Tests
-
-```bash
-uv run python test_server.py
-```
-
 ### Project Structure
 
 ```
